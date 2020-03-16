@@ -1,0 +1,1 @@
+WatchuWant is an application that will choose a restaurant based on your preferences when you don't know what to eat and where to go. The app will suggest one restaurant that the user can accept or deny. 

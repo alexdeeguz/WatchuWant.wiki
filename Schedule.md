@@ -5,30 +5,33 @@
 * John C - flex
 
 ### March 16th, Day 1
-* user auth: modal, login, signup, logout
+* components: splash, login form, signup form
+* user auth: login, logout, signup
 * backend: user and session integration
-* 
 
 ### Day 2
 * finish day 1 tasks
-* 
+* yelp api integration
+* frontend: crud restaurants slice
+* PreferencesForm Component
 
 ### Day 3
-* task 1
-* task 2
+* finish day 2 tasks
+* UserShow Component
+* RestaurantShow Component
+* backend: schema for visited
 
 ### Day 4
-* task 1
-* task 2
+* finish day 3 tasks
+* backend: schema for favorites
+* component: favorite index page
+* component: visited index page
 
 ### Day 5
-* task 1
-* task 2
+* finish day 4 tasks
+* schema for preferences under user
+* prefill preferencesForm with from backend data
 
 ### Day 6
-* task 1
-* task 2
-
-### Day 7
-* task 1
-* task 2
+* finish day 5
+* CSS party!!!

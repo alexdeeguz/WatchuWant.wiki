@@ -1,17 +1,17 @@
 # Group Members and Work Breakdown
-* Kendra O - 
-* Alex D -
-* Try K -
+* Kendra O - Other
+* Alex D - Other
+* Try K - Backend Lead
 * John C - flex
 
 ### March 16th, Day 1
-* task 1
-* task 2
-* task 3
+* user auth: modal, login, signup, logout
+* backend: user and session integration
+* 
 
 ### Day 2
-* task 1
-* task 2
+* finish day 1 tasks
+* 
 
 ### Day 3
 * task 1

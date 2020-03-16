@@ -20,3 +20,4 @@
 
 #Technical Challenges
 * Implementing yelp API with our frontend and backend
+* Make app mobile friendly

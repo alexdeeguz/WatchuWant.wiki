@@ -1,1 +1,7 @@
 Welcome to the WatchuWant wiki!
+
+[WatchuWant]()
+* [Background and Overview]()
+* [Functionality and MVP]()
+* [Technology and Technical Challenges]()
+* [Group Members and Work Breakdown]()

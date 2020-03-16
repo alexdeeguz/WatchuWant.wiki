@@ -18,3 +18,5 @@
 * Visited Restaurant Index
 * Visited Restaurant Index Item
 
+#Technical Challenges
+* Implementing yelp API with our frontend and backend

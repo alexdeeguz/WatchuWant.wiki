@@ -17,3 +17,4 @@
 * Favorites Index
 * Visited Restaurant Index
 * Visited Restaurant Index Item
+

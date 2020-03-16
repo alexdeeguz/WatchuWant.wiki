@@ -8,6 +8,9 @@
 
 ### 2. Yelp API Integration
 
+  * A restaurant will be picked based on how much a user is willing to spend, how far a user is willing to travel, 
+    and the type of food using Yelp's API
+
 ### 3. Visited Restaurants Index Page
 
 ### 4. CRUD for favorite restaurant suggestions
